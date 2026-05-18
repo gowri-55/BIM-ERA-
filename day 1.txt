@@ -1,0 +1,244 @@
+question 1:
+age=int(input())
+salary=int(input())
+if(age>21 and salary>30000):
+    print("YES")
+else:
+    print("NO")
+
+question 2:
+Active=False
+if(not Active):
+    print("Not Active")
+else:
+    print("Active")
+
+question 3:
+Active=False
+if(not Active):
+    print("Not Active")
+else:
+    print("Active")
+
+question 4:
+User=input()
+if(not User=="Admin"):
+    print("Not Admin")
+else:
+    print("Admin")
+
+question 5:
+age=int(input())
+salary=int(input())
+if(age>21 and salary>30000):
+    print("YES")
+else:
+    print("NO")
+
+question 6:
+Attendance=int(input())
+Marks=int(input())
+if(Attendance>75 and Marks>35):
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+question 7:
+File=False
+if(not File):
+    print("Not Available")
+else:
+    print("Available")
+
+question 8:
+category = input()
+if (category == "Electronics" or category == "Furniture"):
+    print("Category matched")
+else:
+    print("Category not matched")
+
+question 9:
+Username=input()
+if(Username=="Akshaya" or Username=="Alekhya" or Username=="Ankitha"):
+    print("Yes")
+else:
+    print("No")
+
+question 10:
+City=input()
+if(City=="Vizag" or City=="Hyd" or City=="Chennai"):
+    print("Allowed")
+else:
+    print("Not Allowed")
+
+question 11:
+marks=int(input())
+if(marks>75):
+    print("Distintion")
+else:
+    print("Pass")
+
+question 12:
+age=int(input())
+License=bool(input())
+if(age>18 and License==True):
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+question 13:
+Age=int(input("Enter age: "))
+Experience=int(input("Enter experience: "))
+Salary=int(input("Enter salary: "))
+if(Age>25 and Experience>5 and Salary>50000):
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+question 14:
+age=int(input())
+salary=int(input())
+if(age>21 and salary>30000):
+    print("YES")
+else:
+    print("NO")
+
+question 15:
+String=input()
+if(String==""):
+    print("Empty")
+else:
+    print("Not Empty")
+
+question 16:
+num1=int(input())
+num2=int(input())
+if(num1%2==0 and num2%2==0):
+    print("Even")
+else:
+    print("Odd")
+
+question 17:
+Marks=int(input())
+if(not Marks >= 35):
+    print("Failed")
+else:
+    print("Pass")
+
+question 18:
+num=int(input())
+if(not num > 0):
+    print("Negative")
+else:
+    print("Positive")
+
+question 19:
+Number = int(input())
+if (Number == 10 or Number == 20 or Number == 30):
+    print("Number matched")
+else:
+    print("Number not matched")
+
+question 20:
+sub1=int(input())
+sub2=int(input())
+if(sub1>35 and sub2>35):
+    print("PASS")
+else:
+    print("FAIL")
+
+question 21:
+Maths=int(input())
+Science=int(input())
+English=int(input())
+if(Maths>=75 and Science>=75 and English>=75):
+    print("Distinction")
+elif(Maths>=35 and Science>=35 and English>=35):
+    print("Pass")
+else:
+    print("Fail")
+
+question 22:
+Password=input()
+if(Password !="abc@123"):
+    print("Incorrect Password")
+else:
+    print("Correct Password")
+
+question 23:
+Amount=int(input("Enter amount: "))
+Coupon=input("Coupon: ")
+Premium=input("Premium: ")
+if(Amount>10000 and Coupon=="yes" and Premium=="yes"):
+    print("Maximum Discount")
+elif(Amount>5000 and Coupon=="yes"):
+    print("Medium Discount")
+else:
+    print("No Discount")
+
+question 24:
+num1=int(input())
+num2=int(input())
+if(num1>0 and num2>0):
+    print("Positive")
+else:
+    print("Negative")
+
+question 25:
+num1=int(input())
+num2=int(input())
+if(num1>0 and num2>0):
+    print("Positive")
+else:
+    print("Negative")
+
+question 26:
+Remaining=int(input())
+Percentage=int(input())
+if (Percentage < 10 and Percentage < 50):
+    print("Project progress meets the deadline condition.")
+else:
+    print("Project progress does not meet the deadline condition.")
+
+question 27:
+Project=input()
+if(not Project == "Completed"):
+    print("Not Completed")
+else:
+    print("Completed")
+
+question 28:
+min_value=100
+max_value=1000
+num=int(input())
+if(num > min_value and num < max_value):
+    print("YES")
+else:
+    print("NO")
+
+question 29:
+temperature = float(input("Enter temperature: "))
+safe_condition = temperature >= 18 and temperature <= 35
+if (not safe_condition):
+    print("Temperature is not safe")
+else:
+    print("Temperature is safe") 
+
+question 30:
+Salary=int(input())
+Experience=int(input())
+if(Salary>50000 or Experience>5):
+    print("Satisfied")
+else:
+    print("Not Satisfied")
+
+question 31:
+Low=0
+High=40
+temperature=int(input())
+if(temperature<Low or temperature>High):
+    print("Extreme low or high")
+else:
+    print("Normal")
+
+

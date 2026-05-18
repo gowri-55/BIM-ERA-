@@ -1,0 +1,211 @@
+question 1:
+s1=int(input("enter  age:"))
+s2=int(input("enter experience:"))
+s3=int(input("enter salary:"))
+if(s1>25 and s2>5 and s3>50000):
+     print("eligible")
+else:
+     print("ineligible")
+
+question 2:
+mm=int(input("enter marks:"))
+sm=int(input("enter marks:"))
+em=int(input("enter marks:"))
+if(mm>=75 and sm>=75 and em>=75):
+    print("first class")
+elif(mm>=35 and sm>=35 and em>=35):
+    print("pass")
+else:
+    print("fail")
+
+question 3:
+s1=str(input("enter username:"))
+s2=int(input("enter password:"))
+s3=int(input("enter otp:"))
+s7=str(input("enter username:"))
+s8=int(input("enter password:"))
+s9=int(input("enter otp:"))
+s4="keerthi"
+s5=123456
+s6=123
+if(s1==s4 and s2==s5 and s3==s6 and s7==s4 and s8==s5 and s9==s6):
+    print("accept")
+else:
+    print("reject")
+
+question 4:
+s1=int(input("enter speed:"))
+s2=int(input("enter data usage:"))
+s3=int(input("enter remaining days:"))
+if(s1>100 and s2>500 and s3>20):
+    print("premium plan")
+elif(s1>50 and s2>250 and s3>10):
+    print("standard plan")
+else:
+    print("basic plan")
+
+question 5:
+s1=str(input("do u have degree(yes/no):"))
+s2=int(input("enter experience:"))
+s3=int(input("enter age:"))
+if(s1=="yes" and s2>=2 and s3>=21):
+    print("eligible")
+else:
+    print("not eligible")
+
+question 6:
+s1 = str(input("do u have ticket availability(yes/no):"))
+s2 =  str(input("do u have passport availability(yes/no):"))
+s3 = int(input("enter luggage weight:"))
+if(s1=="yes" and s2=="yes" and s3<30):
+    print("Boarding allowed")
+else:
+    print("boarding denied")
+
+question 7:
+s1 = int(input("enter marks:"))
+s2 =  int(input("enter attendance:"))
+s3 = int(input("enter income:"))
+if(s1>=85 and s2>=90 and s3<300000):
+    print("scholarship approved")
+else:
+    print("scholarship rejected")
+
+question 8:
+s1 = int(input("enter pin:"))
+s2 = str(input("face detection status(yes/no):"))
+s3 = str(input("fingerprint status(yes/no):"))
+s4 = 1234
+if(s1==s4 and s2=="yes" and s3=="yes"):
+    print("mobile unlocked")
+else:
+    print("access denied")
+
+question 9:
+s1=int(input("enter number of rooms:"))
+s2=int(input("enter number of days:"))
+s3=int(input("enter budget:"))
+if(s1>=2 and s2>=3 and s3>=50000):
+    print("luxury rooms")
+elif(s1>=1 and s2>=2 and s3>=30000):
+    print("standard rooms")
+else:
+    print("budget booking")
+
+question 10:
+s1 = int(input("enter marks:"))
+s2 = int(input("enter marks:"))
+s3 = int(input("enter marks:"))
+s4 = s1+s2+s3
+if(s4>=270):
+    print("topper")
+elif(s4>=180):
+    print("average")
+else:
+    print("needs improvement")
+
+question 11:
+s1 = int(input("enter age:"))
+s2 = int(input("enter weight:"))
+s3 = float(input("enter height:"))
+if(s1>18 and s2>50 and s3>5.5):
+    print("fitness category A")
+elif(s1>16 and s2>30 and s3>4.5):
+    print("fitness category B")
+else:
+    print("basic category")
+
+question 12:
+s1=str(input("do u have license(yes/no):"))
+s2=str(input("do u have helmet status(yes/no):"))
+s3=int(input("enter speed:"))
+if(s1=="yes" and s2>="yes" and s3<=80):
+    print("no fine")
+elif(s1=="yes" and s2>="yes" and s3>=80):
+    print("fine")
+else:
+    print("nothing")
+
+question 13:
+s1 = int(input("enter age:"))
+s2 = str(input("enter day:"))
+s3 = str(input("membership availability:"))
+if(s1<18 and s2=="sunday" and s3=="yes"):
+    print("50% discount")
+elif(s1<19 and s2=="saturday" and s3=="yes"):
+    print("25% discount")
+else:
+    print("no discount")
+
+question 14:
+s1 = int(input("enter temp:"))
+s2 = int(input("enter wind speed:"))
+s3 = str(input("rain status(yes/no):"))
+if(s1>40 and s2>50 and s3=="no"):
+    print("heat alert")
+elif(s1>60 and s2>60 and s3=="yes"):
+    print("storm alert")
+else:
+    print("normal weather")
+
+question 15:
+s1=int(input("enter purchase amount:"))
+s2=str(input("do u have coupon availability(yes/no):"))
+s3=str(input("do u have premium membership(yes/no):"))
+if(s1>1000 and s2=="yes" and s3=="yes"):
+    print("maximum discount")
+elif(s1>800 and s2=="no" and s3=="yes"):
+    print("medium discount")
+else:
+    print("no discount")
+
+question 16:
+s1 = str(input("id status:"))
+s2 = int(input("enter accesslevel:"))
+s3 = str(input("fingerprint status:"))
+if(s1=="yes" and s2>5 and s3=="yes"):
+    print("access granted")
+else:
+    print("access restricted")
+
+question 17:
+s1 = int(input("enter speed:"))
+s2 = int(input("enter fitness:"))
+s3 = int(input("discipline:"))
+if(s1>80 and s2>80 and s3>80):
+    print("selected")
+elif(s1>40 and s2>40 and s3>40):
+    print("waiting list")
+else:
+    print("rejected")
+
+question 18:
+s1 = int(input("enter budget:"))
+s2 = int(input("enter ram:"))
+s3 = int(input("enter storage:"))
+if(s1>100000 and s2>=16 and s3>=512):
+    print("gaming laptop")
+elif(s1>5000 and s2>=8 and s3>=256):
+    print("official laptop")
+else:
+    print("basic laptop")
+
+question 19:
+s1 = int(input("enter salary:"))
+s2 = int(input("enter credit score:"))
+s3 = int(input("enter experience:"))
+if(s1>50000 and s2>750 and s3>3):
+    print("loan approved")
+elif(s1>25000 and s2>375 and s3>1):
+    print("loan under review")
+else:
+    print("loan rejected")
+
+question 20:
+s1 = str(input("door:"))
+s2 = str(input("camera:"))
+s3 = str(input("alarm:"))
+if(s1=="yes" and s2=="yes" and s3=="yes"):
+    print("home secure")
+else:
+    print("security warning")
